@@ -30,7 +30,7 @@
                     Pages = 300,
                     PublishedYear = 2024,
                     InStock = true,
-                    Category = category,
+                    Category = category, 
                     Authors = new List<Author> { author }
                 };
 
